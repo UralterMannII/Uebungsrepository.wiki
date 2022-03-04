@@ -12,5 +12,6 @@ Un hier der Link auf das file:
 
 * <a href="https://raw.githubusercontent.com/Plushtoast/dsa5-foundryVTT-wiki/master/de/files/fvtt-autoanimations-autorecognition.json" type="application/json" target="_blank">Das (!) File type="application/json" target="_blank"</a>
 
-[[MediaWiki-Button |Typ=progressive-normal |Link=Artikel |Text=Zum Artikel]]
+<!-- Place this tag where you want the button to render. -->
+<a class="github-button" href="https://github.com/ntkme/github-buttons/archive/HEAD.zip" data-icon="octicon-download" aria-label="Download ntkme/github-buttons on GitHub">Download</a>
 
