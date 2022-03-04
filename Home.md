@@ -13,3 +13,5 @@ Und hier der Link auf das file:
 <p><a class="github-button" href="https://raw.githubusercontent.com/Plushtoast/dsa5-foundryVTT-wiki/master/de/files/fvtt-autoanimations-autorecognition.json" data-icon="octicon-download" aria-label="Download ntkme/github-buttons on GitHub">Download 2</a>
 
 <button>xxx</button>
+
+* [Das(!) zip-File](https://raw.githubusercontent.com/Plushtoast/dsa5-foundryVTT-wiki/master/de/files/fvtt-autoanimations-autorecognition.zip)
