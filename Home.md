@@ -9,3 +9,6 @@ Un hier der Link auf das file:
 
 * <a href="https://raw.githubusercontent.com/Plushtoast/dsa5-foundryVTT-wiki/master/de/files/fvtt-autoanimations-autorecognition.json" target="_blank">Das (!) File target=_blank</a>
 * [Das(!) File](https://raw.githubusercontent.com/Plushtoast/dsa5-foundryVTT-wiki/master/de/files/fvtt-autoanimations-autorecognition.json?actio=download)
+
+* <a href="https://raw.githubusercontent.com/Plushtoast/dsa5-foundryVTT-wiki/master/de/files/fvtt-autoanimations-autorecognition.json" type="application/json" target="_blank">Das (!) File type="application/json" target="_blank"</a>
+
